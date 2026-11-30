@@ -1,0 +1,51 @@
+Outlet_Type,Item_Type,records,mean_sales
+Supermarket Type3,Fruits and Vegetables,116,4116.21
+Supermarket Type3,Meat,41,4032.99
+Supermarket Type3,Canned,60,3844.86
+Supermarket Type3,Household,83,3815.38
+Supermarket Type3,Breads,23,3731.46
+Supermarket Type3,Snack Foods,114,3704.9
+Supermarket Type3,Frozen Foods,75,3633.56
+Supermarket Type3,Dairy,50,3610.61
+Supermarket Type3,Soft Drinks,37,3311.11
+Supermarket Type3,Baking Goods,56,3204.85
+Supermarket Type3,Health and Hygiene,49,3171.52
+Supermarket Type1,Starchy Foods,89,2586.82
+Supermarket Type1,Seafood,29,2577.04
+Supermarket Type1,Snack Foods,631,2427.65
+Supermarket Type1,Fruits and Vegetables,658,2421.77
+Supermarket Type1,Household,484,2408.51
+Supermarket Type1,Dairy,352,2404.59
+Supermarket Type1,Canned,335,2349.28
+Supermarket Type1,Breakfast,56,2313.35
+Supermarket Type1,Breads,120,2295.58
+Supermarket Type1,Others,87,2294.09
+Supermarket Type1,Hard Drinks,128,2285.88
+Supermarket Type1,Meat,202,2284.17
+Supermarket Type1,Frozen Foods,445,2254.21
+Supermarket Type2,Dairy,60,2250.05
+Supermarket Type2,Breads,21,2246.85
+Supermarket Type1,Health and Hygiene,258,2218.04
+Supermarket Type1,Soft Drinks,242,2151.21
+Supermarket Type1,Baking Goods,330,2128.21
+Supermarket Type2,Household,78,2108.9
+Supermarket Type2,Snack Foods,111,2096.55
+Supermarket Type2,Meat,33,2016.18
+Supermarket Type2,Fruits and Vegetables,109,1988.57
+Supermarket Type2,Canned,60,1942.7
+Supermarket Type2,Frozen Foods,75,1942.57
+Supermarket Type2,Baking Goods,57,1876.21
+Supermarket Type2,Soft Drinks,33,1873.14
+Supermarket Type2,Health and Hygiene,48,1869.95
+Grocery Store,Breads,26,405.78
+Grocery Store,Meat,49,385.08
+Grocery Store,Health and Hygiene,54,381.57
+Grocery Store,Snack Foods,115,361.95
+Grocery Store,Household,99,361.79
+Grocery Store,Dairy,74,352.6
+Grocery Store,Canned,58,341.97
+Grocery Store,Soft Drinks,42,335.67
+Grocery Store,Fruits and Vegetables,119,325.44
+Grocery Store,Frozen Foods,86,324.76
+Grocery Store,Others,23,309.6
+Grocery Store,Baking Goods,66,289.32

@@ -1,0 +1,21 @@
+{
+    "project": "Big Mart Sales Intelligence",
+    "model": "XGBoost",
+    "parameters": {
+        "model__subsample": 1.0,
+        "model__n_estimators": 350,
+        "model__max_depth": 2,
+        "model__learning_rate": 0.03
+    },
+    "train_rows": 8523,
+    "holdout_rows": 1705,
+    "prediction_rows": 5681,
+    "sklearn_version": "1.6.1",
+    "evaluation": {
+        "MAE": 717.5675797647729,
+        "RMSE": 1021.2152805837067,
+        "R2": 0.6163016428669441,
+        "Bias": 18.731674176401267
+    },
+    "rmse_improvement_percentage": 38.182710861774275
+}
