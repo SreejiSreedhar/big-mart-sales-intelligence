@@ -4,7 +4,7 @@ import pandas as pd
 import streamlit as st
 
 st.set_page_config(page_title='Big Mart Sales Intelligence', layout='wide')
-ROOT = Path(__file__).resolve().parent / 'reports'
+ROOT = Path(__file__).resolve().parent
 
 @st.cache_data
 def load(name):
