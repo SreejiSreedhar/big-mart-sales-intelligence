@@ -21,5 +21,18 @@ streamlit run app.py
 
 The dashboard reads saved aggregate reports; it does not perform live inference. The notebook requires separately obtained Train.csv and Test.csv in Colab. It also requires numpy, pandas, matplotlib, seaborn, scipy, scikit-learn, xgboost and joblib. The recorded scikit-learn version is 1.6.1.
 
-## Limitations and data provenance
-Original dataset source and publication permissions are not verified. Keep this repository and its derived reports private until permissions are confirmed. Raw datasets, individual predictions and trained model are excluded. Currency and observation period are unknown. This is not chronological forecasting, and results do not establish causation or new-outlet performance. AI tools assisted redevelopment; the author is responsible for reviewing and understanding the implementation.
+## Dataset Source and Acknowledgements
+
+- **Dataset:** BigMart Sales Data
+- **Kaggle uploader:** brijbhushannanda1979
+- **Source:** https://www.kaggle.com/datasets/brijbhushannanda1979/bigmart-sales-data
+- **Licence displayed on Kaggle:** CC0 — Public Domain
+- **Dataset files:** Train.csv and Test.csv
+- **Training dataset:** 8,523 records
+- **Unlabelled test dataset:** 5,681 records
+
+This educational portfolio project extends the original sales prediction exercise through statistical analysis, SQL analytics, feature engineering, regression modelling, hyperparameter optimisation, explainable AI and interactive business intelligence.
+
+The raw datasets and individual sales predictions are not redistributed in this repository.
+
+The original reporting period and currency are unspecified. Results represent experimental predictive performance rather than actual commercial outcomes.
