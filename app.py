@@ -76,7 +76,7 @@ else:
     st.write('Review Grocery Store estimates carefully because relative MAE is high. Compare both absolute and relative errors before prioritising improvements.')
     st.write('Investigate category performance with sample sizes in mind. Collect inventory, promotion and dated sales information before making operational decisions.')
     st.subheader('Limitations')
-    st.markdown('''- Dataset source, licence, currency and reporting period remain unverified.
+    st.markdown('''- - The original currency and reporting period are unspecified.
 - Regression, not time-series forecasting; recorded sales are not necessarily demand.
 - Test.csv has no labels, so its prediction accuracy is unknown.
 - The notebook clips negative exported predictions to zero; reported evaluation metrics are for unconstrained predictions.
