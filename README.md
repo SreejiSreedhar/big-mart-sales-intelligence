@@ -2,6 +2,13 @@
 
 Retail sales regression and business analytics using Python, SQL, scikit-learn and XGBoost. This project extends an earlier XGBoost implementation with model comparison, statistical analysis and error diagnostics.
 
+## Live Interactive Dashboard
+
+[Launch the Big Mart Sales Intelligence Dashboard](https://big-mart-sales-intelligence.streamlit.app/)
+
+Explore retail sales patterns, model performance, segment-level prediction errors, permutation feature importance and business insights through an interactive Streamlit dashboard.
+
+
 ## Results
 - 8,523 labelled observations; 1,705 held out for evaluation.
 - XGBoost: MAE 717.57, RMSE 1,021.22, R² 0.6163.
