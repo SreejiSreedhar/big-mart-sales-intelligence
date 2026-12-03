@@ -36,3 +36,13 @@ This educational portfolio project extends the original sales prediction exercis
 The raw datasets and individual sales predictions are not redistributed in this repository.
 
 The original reporting period and currency are unspecified. Results represent experimental predictive performance rather than actual commercial outcomes.
+## Limitations
+
+- The dataset covers only 10 retail outlets, limiting the generalisability of the findings to other retail environments.
+- The original sales reporting period and currency are unspecified.
+- Missing values in product weight and outlet size require imputation, which may introduce uncertainty.
+- The dataset does not provide sufficient historical sales information for time-series forecasting or seasonal demand analysis.
+- Model performance has not been externally validated on independent retail datasets or previously unseen outlets.
+- Feature importance identifies predictive relationships rather than causal effects.
+- Business recommendations are illustrative and have not been validated through real-world commercial experiments.
+- The dashboard is an analytical prototype rather than a production-ready sales forecasting system.
