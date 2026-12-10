@@ -60,4 +60,3 @@ The demo generates 2,000 fictional observations using a fixed seed, splits them 
 
 Run automated tests with `python -m unittest -v test_inference`.
 
-The engineering extension was developed with AI assistance.
