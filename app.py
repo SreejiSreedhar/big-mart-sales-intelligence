@@ -2,6 +2,7 @@ from pathlib import Path
 import json
 import pandas as pd
 import streamlit as st
+from inference import train_demo, predict_sales, OUTLETS
 
 st.set_page_config(page_title='Big Mart Sales Intelligence', layout='wide')
 ROOT = Path(__file__).resolve().parent
@@ -13,8 +14,8 @@ def load(name):
 meta = json.loads((ROOT / 'metadata.json').read_text())
 st.title('Big Mart Sales Intelligence')
 st.caption('Retail analytics | Regression | Model diagnostics')
-page = st.sidebar.radio('Explore', ['Retail Overview', 'Model Performance', 'Error Analysis', 'Explainable AI', 'Business Insights'])
-st.sidebar.caption('Offline analytical dashboard based on saved project reports.')
+page = st.sidebar.radio('Explore', ['Retail Overview', 'Model Performance', 'Error Analysis', 'Explainable AI', 'Business Insights', 'Live Sales Prediction'])
+st.sidebar.caption('Research reports and independent fictional regression demo.')
 
 if page == 'Retail Overview':
     a,b,c = st.columns(3)
@@ -70,7 +71,7 @@ elif page == 'Explainable AI':
     st.subheader('Unseen-product stress test')
     st.dataframe(load('unseen_product_stress.csv'), hide_index=True)
     st.write('GroupKFold separates product identifiers across folds. This supplementary development-data test is not an independent new-outlet evaluation.')
-else:
+elif page == 'Business Insights':
     st.subheader('Business recommendations')
     st.write('Investigate price and outlet characteristics as predictive signals, without assuming causal effects.')
     st.write('Review Grocery Store estimates carefully because relative MAE is high. Compare both absolute and relative errors before prioritising improvements.')
@@ -81,6 +82,22 @@ else:
 - Test.csv has no labels, so its prediction accuracy is unknown.
 - The notebook clips negative exported predictions to zero; reported evaluation metrics are for unconstrained predictions.
 - New-outlet performance is unverified; repeated observations limit statistical inference.
-- This dashboard displays saved reports and does not generate live predictions.''')
+- The live demo uses an independent fictional model, not the original research model.''')
     st.subheader('Exploratory statistical summary')
     st.dataframe(load('statistical_summary.csv'), hide_index=True)
+
+else:
+    st.subheader('Live sales prediction — fictional retail data')
+    st.warning('Educational simulation only. Not a commercial forecast. Do not enter confidential business data. Hosting infrastructure may log activity.')
+    @st.cache_resource
+    def demo_model():
+        return train_demo()
+    model, metrics = demo_model()
+    price = st.slider('Fictional listed price (units)', 20.0, 250.0, 100.0)
+    visibility = st.slider('Fictional visibility fraction', 0.0, 0.2, 0.1, 0.01)
+    outlet = st.selectbox('Fictional outlet type', OUTLETS)
+    st.metric('Predicted fictional sales (units)', f'{predict_sales(model, price, visibility, outlet):,.2f}')
+    st.caption('Gradient boosting regression trained on generated data. Predictions are clipped to zero. No currency or time period is implied.')
+    st.subheader('Independent fictional holdout evaluation')
+    st.dataframe(pd.DataFrame({'Metric': list(metrics), 'Value': list(metrics.values())}), hide_index=True)
+    st.caption('Synthetic relationships are designed into the generator; these results do not establish real-world accuracy or causal effects.')

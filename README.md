@@ -26,7 +26,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-The dashboard reads saved aggregate reports; it does not perform live inference. The notebook requires separately obtained Train.csv and Test.csv in Colab. It also requires numpy, pandas, matplotlib, seaborn, scipy, scikit-learn, xgboost and joblib. The recorded scikit-learn version is 1.6.1.
+The research dashboard reads saved aggregate reports. The separate live prediction page performs inference on an independently generated fictional retail model. The notebook requires separately obtained Train.csv and Test.csv in Colab. It also requires numpy, pandas, matplotlib, seaborn, scipy, scikit-learn, xgboost and joblib. The recorded scikit-learn version is 1.6.1.
 
 ## Dataset Source and Acknowledgements
 
@@ -40,7 +40,7 @@ The dashboard reads saved aggregate reports; it does not perform live inference.
 
 This educational portfolio project extends the original sales prediction exercise through statistical analysis, SQL analytics, feature engineering, regression modelling, hyperparameter optimisation, explainable AI and interactive business intelligence.
 
-The raw datasets and individual sales predictions are not redistributed in this repository.
+The raw datasets and individual sales predictions are not redistributed in this repository. The exact provenance of the original supplied files and applicability of the listed licence have not been independently verified.
 
 The original reporting period and currency are unspecified. Results represent experimental predictive performance rather than actual commercial outcomes.
 ## Limitations
@@ -53,3 +53,11 @@ The original reporting period and currency are unspecified. Results represent ex
 - Feature importance identifies predictive relationships rather than causal effects.
 - Business recommendations are illustrative and have not been validated through real-world commercial experiments.
 - The dashboard is an analytical prototype rather than a production-ready sales forecasting system.
+
+## Independent live regression demonstration
+
+The demo generates 2,000 fictional observations using a fixed seed, splits them into 1,600 training and 400 holdout records, and fits a scikit-learn GradientBoostingRegressor. Inputs are fictional listed price, visibility and outlet type. The model is trained locally at application startup and cached; no original research data or model weights are required. Holdout predictions are clipped to zero and compared with a training-mean baseline. The original XGBoost results above are separate and unchanged. Synthetic metrics do not demonstrate real retail accuracy, causal effects or forecasting ability. Do not enter confidential business information; hosting infrastructure may log activity.
+
+Run automated tests with `python -m unittest -v test_inference`.
+
+The engineering extension was developed with AI assistance.
